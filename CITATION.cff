@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite the archived release."
 title: "A Constant Competitive Ratio for Dynamic Mixture-of-Experts Serving"
 type: article
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-08-11
 authors:
   - family-names: Vergeres
