@@ -1,0 +1,28 @@
+{
+  "title": "A Constant Competitive Ratio for Dynamic Mixture-of-Experts Serving",
+  "description": "<p>We prove a factor-16 competitive guarantee for a deterministic fractional algorithm for Dynamic MoE Serving and, against an oblivious adversary, a randomized factor-48 guarantee for the original integral problem. Thus the optimal randomized competitive ratio is Theta(1) under the stated algebraic real-RAM model. This record contains the rendered preprint and its complete LaTeX source.</p>",
+  "creators": [
+    {
+      "name": "Vergeres, Thomas"
+    }
+  ],
+  "access_right": "open",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-08-11",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "mixture of experts",
+    "online algorithms",
+    "competitive analysis",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21895571",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
